@@ -10,6 +10,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Fixed
 
 - Fixed CodeQL analysis failing again after Dependabot bumped `github/codeql-action` init and analyze separately; both now move to v4.38.3 together and Dependabot groups them ([#227](https://github.com/matheus-meneses/grafana-dynamic-search/pull/227))
+- Fixed plugin signing failing in CI after `@grafana/sign-plugin@latest` moved to v4, which requires Node 24.5; the sign script now pins v3 while CI stays on Node 22 ([#227](https://github.com/matheus-meneses/grafana-dynamic-search/pull/227))
 - Fixed lint crashing after `@grafana/eslint-config` v10 dropped the `flat.js` entry point by importing the package root, matching the current `create-plugin` template ([#227](https://github.com/matheus-meneses/grafana-dynamic-search/pull/227))
 - Fixed CodeQL analysis failing by bumping `github/codeql-action` init and analyze to the same version, v4.37.1 ([#167](https://github.com/matheus-meneses/grafana-dynamic-search/pull/167))
 - Fixed recurring `npm ci` lockfile drift in CI by aligning the declared `packageManager` to npm 10, matching the CI toolchain ([#168](https://github.com/matheus-meneses/grafana-dynamic-search/pull/168))
