@@ -9,11 +9,20 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Fixed
 
+- Fixed CodeQL analysis failing again after Dependabot bumped `github/codeql-action` init and analyze separately; both now move to v4.38.3 together and Dependabot groups them
+- Fixed lint crashing after `@grafana/eslint-config` v10 dropped the `flat.js` entry point by importing the package root, matching the current `create-plugin` template
 - Fixed CodeQL analysis failing by bumping `github/codeql-action` init and analyze to the same version, v4.37.1 ([#167](https://github.com/matheus-meneses/grafana-dynamic-search/pull/167))
 - Fixed recurring `npm ci` lockfile drift in CI by aligning the declared `packageManager` to npm 10, matching the CI toolchain ([#168](https://github.com/matheus-meneses/grafana-dynamic-search/pull/168))
 
 ### Dependencies
 
+- Bump the eslint group: `@grafana/eslint-config` to 10.0.3, `@stylistic/eslint-plugin` to 6.0.1, `@typescript-eslint/*` to 8.74.0, `eslint-plugin-jsdoc` to 65.6.3, `eslint-config-prettier` to 10.1.9, and `eslint` to 9.39.5
+- Hold `eslint` on v9 because `eslint-plugin-react` 7.37.5 does not support ESLint 10 yet; Dependabot now ignores `eslint` major updates
+- Remove the unused and deprecated `@stylistic/eslint-plugin-ts`
+- Bump the unit-test group: `@testing-library/jest-dom` to 7.0.1, `@testing-library/dom` to 10.4.2, `@testing-library/react` to 16.3.3, `jest` and `jest-environment-jsdom` to 30.5.2
+- Bump `glob` to 15.0.0
+- Bump transitive `dompurify` to 3.5.1, `zod` to 4.6.7, `terser` to 5.51.4, `fast-uri` to 3.1.9, `postcss-selector-parser` to 7.2.1, `source-map-js` to 1.3.0, and `brace-expansion` to 1.1.22
+- Bump `github/codeql-action` to v4.38.3, `grafana/plugin-actions/e2e-version` to 3.2.0, `grafana/plugin-actions/playwright-gh-pages/upload-report-artifacts` to 1.0.3, and `actions/download-artifact` to 8.0.2
 - Bump `@grafana/data`, `@grafana/i18n`, and `@grafana/runtime` to 13.1.0 ([#168](https://github.com/matheus-meneses/grafana-dynamic-search/pull/168))
 - Bump `webpack` to 5.108.4, `webpack-cli` to 7.2.1, and `semver` to 7.8.5 ([#168](https://github.com/matheus-meneses/grafana-dynamic-search/pull/168))
 - Bump `actions/setup-node` to v7.0.0 ([#159](https://github.com/matheus-meneses/grafana-dynamic-search/pull/159))
