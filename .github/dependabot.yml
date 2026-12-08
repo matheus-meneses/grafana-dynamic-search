@@ -18,6 +18,9 @@ updates:
       - dependency-name: 'eslint'
         update-types:
           - 'version-update:semver-major'
+      - dependency-name: '@grafana/*'
+        versions:
+          - '>=13.2.0'
     groups:
       unit-test:
         patterns:

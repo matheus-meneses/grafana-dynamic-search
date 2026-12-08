@@ -7,6 +7,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Security
+
+- Resolved critical `cross-spawn` and `websocket-driver` advisories and high `nanoid`, `browserslist`, `js-cookie`, and `moment` advisories by updating `cross-spawn` to 7.1.2, `websocket-driver` to 0.8.3, `nanoid` to 3.3.20, `browserslist` to 4.29.6, `qs` to 6.17.1, `serialize-javascript` to 7.1.5, `baseline-browser-mapping` to 2.11.43, and `react-use` to 17.6.1 ([#227](https://github.com/matheus-meneses/grafana-dynamic-search/pull/227))
+- Bump `@grafana/data`, `@grafana/i18n`, `@grafana/runtime`, `@grafana/schema`, and `@grafana/ui` to 13.1.11, pinned to the 13.1 line because 13.2 and later require React 19; Dependabot now ignores `@grafana/*` 13.2 and later ([#227](https://github.com/matheus-meneses/grafana-dynamic-search/pull/227))
+
 ### Fixed
 
 - Fixed CodeQL analysis failing again after Dependabot bumped `github/codeql-action` init and analyze separately; both now move to v4.38.3 together and Dependabot groups them ([#227](https://github.com/matheus-meneses/grafana-dynamic-search/pull/227))
