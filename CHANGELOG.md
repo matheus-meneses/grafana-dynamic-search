@@ -15,6 +15,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Fixed
 
 - Fixed CodeQL analysis failing again after Dependabot bumped `github/codeql-action` init and analyze separately; both now move to v4.38.3 together and Dependabot groups them ([#227](https://github.com/matheus-meneses/grafana-dynamic-search/pull/227))
+- Fixed e2e tests timing out on Grafana 13.2 and later by bumping `@grafana/plugin-e2e` to 4.1.1; v3.10 waited for a panel-edit button that no longer exists, so every `addPanel` call hung ([#227](https://github.com/matheus-meneses/grafana-dynamic-search/pull/227))
 - Fixed plugin signing failing in CI after `@grafana/sign-plugin@latest` moved to v4, which requires Node 24.5; the sign script now pins v3 while CI stays on Node 22 ([#227](https://github.com/matheus-meneses/grafana-dynamic-search/pull/227))
 - Fixed lint crashing after `@grafana/eslint-config` v10 dropped the `flat.js` entry point by importing the package root, matching the current `create-plugin` template ([#227](https://github.com/matheus-meneses/grafana-dynamic-search/pull/227))
 - Fixed CodeQL analysis failing by bumping `github/codeql-action` init and analyze to the same version, v4.37.1 ([#167](https://github.com/matheus-meneses/grafana-dynamic-search/pull/167))
