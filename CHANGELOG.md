@@ -7,6 +7,21 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.7.1]
+
+### Changed
+
+- E2E tests now run against the open source `grafana/grafana` image instead of `grafana/grafana-enterprise`, following the new `grafana/plugin-actions/e2e-version` v4 default ([#232](https://github.com/matheus-meneses/grafana-dynamic-search/pull/232))
+
+### Dependencies
+
+- Bump `@testing-library/jest-dom` to 8.0.0 ([#231](https://github.com/matheus-meneses/grafana-dynamic-search/pull/231))
+- Bump `eslint-plugin-jsdoc` to 65.7.0 ([#233](https://github.com/matheus-meneses/grafana-dynamic-search/pull/233))
+- Bump `glob` to 15.0.1 ([#234](https://github.com/matheus-meneses/grafana-dynamic-search/pull/234))
+- Bump `github/codeql-action` init and analyze to v4.39.5 ([#229](https://github.com/matheus-meneses/grafana-dynamic-search/pull/229))
+- Bump `grafana/plugin-actions/e2e-version` to 4.0.1 ([#232](https://github.com/matheus-meneses/grafana-dynamic-search/pull/232))
+- Bump `actions/upload-artifact` to 7.0.2 ([#230](https://github.com/matheus-meneses/grafana-dynamic-search/pull/230))
+
 ## [1.7.0]
 
 ### Security
