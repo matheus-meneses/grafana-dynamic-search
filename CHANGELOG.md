@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.7.0]
+
 ### Security
 
 - Resolved critical `cross-spawn` and `websocket-driver` advisories and high `nanoid`, `browserslist`, `js-cookie`, and `moment` advisories by updating `cross-spawn` to 7.1.2, `websocket-driver` to 0.8.3, `nanoid` to 3.3.20, `browserslist` to 4.29.6, `qs` to 6.17.1, `serialize-javascript` to 7.1.5, `baseline-browser-mapping` to 2.11.43, and `react-use` to 17.6.1 ([#227](https://github.com/matheus-meneses/grafana-dynamic-search/pull/227))
