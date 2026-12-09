@@ -14,6 +14,13 @@ updates:
     commit-message:
       prefix: 'chore'
       include: 'scope'
+    ignore:
+      - dependency-name: 'eslint'
+        update-types:
+          - 'version-update:semver-major'
+      - dependency-name: '@grafana/*'
+        versions:
+          - '>=13.2.0'
     groups:
       unit-test:
         patterns:
@@ -50,3 +57,7 @@ updates:
     commit-message:
       prefix: 'chore(ci)'
     open-pull-requests-limit: 5
+    groups:
+      codeql-action:
+        patterns:
+          - 'github/codeql-action*'
