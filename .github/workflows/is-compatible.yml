@@ -30,7 +30,7 @@ jobs:
           echo "modulets=${MODULETS}" >> $GITHUB_OUTPUT
 
       - name: Compatibility check
-        uses: grafana/plugin-actions/is-compatible@6a283a4015776c4becd1708906b59b2e78c221ae # is-compatible/v1.0.4
+        uses: grafana/plugin-actions/is-compatible@7e6dab9577af21125b8d17f84290c18a30d653b7 # is-compatible/v1.1.1
         with:
           module: ${{ steps.find-module-ts.outputs.modulets }}
           comment-pr: 'no'
